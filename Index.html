@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Sorry ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+      text-align: center;
+    }
+
+    .slider {
+      width: 90%;
+      max-width: 500px;
+    }
+
+    .slide {
+      display: none;
+      font-size: 24px;
+      animation: fade 1s ease-in-out;
+    }
+
+    .slide.active {
+      display: block;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="slider">
+    <div class="slide active">Hey ❤️</div>
+    <div class="slide">I know I made a mistake 😔</div>
+    <div class="slide">I never wanted to hurt you</div>
+    <div class="slide">You mean a lot to me 💖</div>
+    <div class="slide">Please forgive me 🙏</div>
+    <div class="slide">I'm really sorry 🥺</div>
+  </div>
+
+  <script>
+    let slides = document.querySelectorAll(".slide");
+    let index = 0;
+
+    setInterval(() => {
+      slides[index].classList.remove("active");
+      index = (index + 1) % slides.length;
+      slides[index].classList.add("active");
+    }, 2500);
+  </script>
+
+</body>
+</html>
